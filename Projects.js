@@ -69,9 +69,25 @@ const PROJECTS = [
   {
     name: "Call Me Maybe",
     type: "ai",
-    stack: "Python / PyTorch / Transformers",
-    description: "Built schema-constrained function calling with Qwen3-0.6B. Token-level decoding keeps function names and arguments valid, then Pydantic validates the final JSON.",
-    highlights: "Qwen3 • Constrained Decoding • Pydantic",
-    github: "https://github.com/Ahmadalameri-0/call_me_maybe",
-  }
+    stack: "Python • Qwen3-0.6B • Pydantic • uv",
+    description: "Part 1 of my local AI systems stack: a constrained function-calling engine built on Qwen3-0.6B using token-level decoding rules and strict Pydantic schemas for reliable tool execution.",
+    highlights: "Constrained Decoding • Tool Execution",
+    github: "https://github.com/Ahmadalameri-0/Call_Me_Maybe" // تأكد من تطابق الرابط لديك
+  },
+  {
+    name: "RAG Against the Machine",
+    type: "ai",
+    stack: "Python • BM25 • Qwen3-0.6B • Pydantic • mypy",
+    description: "Part 2 of my local AI stack: a first-principles Lexical RAG pipeline over the vLLM codebase (no LangChain or vector DBs). Built a custom code-aware BM25 inverted index and local batched Qwen3-0.6B inference—laying the retrieval layer for autonomous agents.",
+    highlights: "83% Docs / 77.8% Code Recall@5 • 4.41s Index",
+    github: "https://github.com/Ahmadalameri-0/RAG_against_the_machine"
+  },
+  {
+    name: "Agent Smith (In Progress)",
+    type: "ai",
+    stack: "Python • Autonomous Agents • Tool Use • RAG",
+    description: "Part 3 of my local AI stack: uniting constrained tool calling (Call Me Maybe) and first-principles retrieval (RAG) into a self-directed agentic execution loop.",
+    highlights: "Agentic Loop • Memory + Tools",
+    github: "https://github.com/Ahmadalameri-0/Agent_Smith"
+  },
 ];
