@@ -24,7 +24,7 @@ const CONTENT = {
   stack: {
     school42: {
       badge: "42 Network • Core Curriculum",
-      title: "42 Irbid — Software Engineering",
+      title: "42 — Software Engineering",
       text: "Peer-to-peer, project-based engineering without lectures. Focused on C, Unix, memory management, concurrency, and Python.",
       url: "https://www.42network.org/",
       linkLabel: "42network.org ↗",
@@ -49,11 +49,11 @@ const CONTENT = {
       badge: "Structured Roadmap",
       title: "Programming Advices",
       url: "https://programmingadvices.com",
-      text: 'Following Dr. Mohammed Abu-Hadhoud’s CS & C++ roadmap. Completed through <strong class="text-white"> (Algorithms & Problem Solving Level 3)</strong> and progressing through OOP, memory management, and core problem solving.',
+      text: 'Following Dr. Mohammed Abu-Hadhoud’s CS & C++ roadmap. Completed <strong class="text-white">C++ L1–L2, Pointers & Memory, and Problem Solving L1–L3</strong>, and currently advancing through intermediate problem solving and OOP.',
       currentCourse: 9,
       totalCourses: 24,
-      phase: "Phase 1: Core Foundations",
-      status: "In Progress (Course 09)",
+      phase: "Phase 1: Foundations",
+      status: "Course 09",
       done: "✓ C++ L1 & L2 • ✓ Pointers & Memory • ✓ Problem Solving L1–L3",
     },
   },

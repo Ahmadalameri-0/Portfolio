@@ -5,6 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ahmad Bani Amer | Software Engineer</title>
 
+    <!-- SEO & Meta Description -->
+    <meta name="description" content="Ahmad Bani Amer — 42 Irbid Software Engineering student building systems, algorithms, and local AI tools in C, C++, and Python.">
+    <meta name="author" content="Ahmad Bani Amer">
+
+    <!-- Favicon (Inline SVG) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23000000'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter, sans-serif' font-weight='700' font-size='34' fill='%23ffffff'%3EA%3Ctspan fill='%232997ff'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph (LinkedIn, WhatsApp, Facebook) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ahmadalameri-0.github.io/Portfolio/">
+    <meta property="og:title" content="Ahmad Bani Amer | Software Engineer">
+    <meta property="og:description" content="42 Irbid student building systems, algorithms, and local AI projects in C, C++, and Python.">
+    <meta property="og:image" content="https://ahmadalameri-0.github.io/Portfolio/preview.png">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://ahmadalameri-0.github.io/Portfolio/">
+    <meta name="twitter:title" content="Ahmad Bani Amer | Software Engineer">
+    <meta name="twitter:description" content="42 Irbid student building systems, algorithms, and local AI projects in C, C++, and Python.">
+    <meta name="twitter:image" content="https://ahmadalameri-0.github.io/Portfolio/preview.png">
+
     <script src="https://cdn.tailwindcss.com"></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -117,10 +138,10 @@
 </head>
 <body class="selection:bg-apple-blue selection:text-white">
 
-    <!-- Sticky / Fixed Top Header + Contacts Bar -->
+    <!-- Sticky / Fixed Top Header + Contacts Bar (Mobile Optimized) -->
     <header class="fixed top-4 left-0 right-0 z-50 flex justify-center px-3">
-        <nav class="apple-glass rounded-full px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs sm:text-sm font-medium shadow-2xl max-w-5xl w-fit">
-            <a href="#hero" data-c="nav.logo" class="text-white font-semibold tracking-tight hover:text-apple-blue transition-colors"></a>
+        <nav class="apple-glass rounded-full px-3.5 sm:px-6 py-2 sm:py-2.5 flex items-center justify-between sm:justify-center gap-2.5 sm:gap-6 text-xs sm:text-sm font-medium shadow-2xl max-w-5xl w-fit">
+            <a href="#hero" data-c="nav.logo" class="text-white font-semibold tracking-tight hover:text-apple-blue transition-colors shrink-0"></a>
 
             <div class="hidden md:flex items-center gap-5 text-apple-muted border-r border-white/10 pr-5">
                 <a href="#stack" data-c="nav.stack" class="hover:text-white transition-colors"></a>
@@ -129,19 +150,23 @@
             </div>
 
             <!-- Always-Visible Sticky Contacts -->
-            <div class="flex items-center gap-2 sm:gap-3">
-                <a id="nav-phone" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 hover:bg-emerald-500/25 transition-all font-mono text-[11px] sm:text-xs">
+            <div class="flex items-center gap-1.5 sm:gap-2.5">
+                <a id="nav-phone" title="Call +962 77 651 5958" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 sm:py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 hover:bg-emerald-500/25 transition-all font-mono text-[11px] sm:text-xs whitespace-nowrap">
                     <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
-                    <span data-c="contact.phoneDisplay"></span>
+                    <span data-c="contact.phoneDisplay" class="hidden sm:inline"></span>
+                    <span class="sm:hidden">Call</span>
                 </a>
-                <a id="nav-email" title="Email" class="px-2.5 py-1 rounded-full bg-white/5 hover:bg-white/15 text-white/90 transition-all text-xs">
-                    <span data-c="contact.emailLabel"></span>
+                <a id="nav-email" title="Email" class="inline-flex items-center gap-1 px-2.5 py-1.5 sm:py-1 rounded-full bg-white/5 hover:bg-white/15 text-white/90 transition-all text-xs">
+                    <svg class="w-3.5 h-3.5 sm:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+                    <span data-c="contact.emailLabel" class="hidden sm:inline"></span>
                 </a>
-                <a id="nav-linkedin" target="_blank" rel="noopener" title="LinkedIn" class="px-2.5 py-1 rounded-full bg-[#0A66C2]/80 hover:bg-[#0A66C2] text-white transition-all text-xs">
-                    <span data-c="contact.linkedinLabel"></span>
+                <a id="nav-linkedin" target="_blank" rel="noopener" title="LinkedIn" class="inline-flex items-center px-2.5 py-1.5 sm:py-1 rounded-full bg-[#0A66C2]/85 hover:bg-[#0A66C2] text-white transition-all text-xs font-semibold">
+                    <span class="sm:hidden">in</span>
+                    <span data-c="contact.linkedinLabel" class="hidden sm:inline font-medium"></span>
                 </a>
-                <a id="nav-github" target="_blank" rel="noopener" title="GitHub" class="px-2.5 py-1 rounded-full bg-white text-black hover:bg-white/90 transition-all text-xs font-semibold">
-                    <span data-c="contact.githubLabel"></span>
+                <a id="nav-github" target="_blank" rel="noopener" title="GitHub" class="inline-flex items-center px-2.5 py-1.5 sm:py-1 rounded-full bg-white text-black hover:bg-white/90 transition-all text-xs font-semibold">
+                    <span class="sm:hidden">GH</span>
+                    <span data-c="contact.githubLabel" class="hidden sm:inline"></span>
                 </a>
             </div>
         </nav>
