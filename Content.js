@@ -49,7 +49,7 @@ const CONTENT = {
       badge: "Structured Roadmap",
       title: "Programming Advices",
       url: "https://programmingadvices.com",
-      text: "Following Dr. Mohammed Abu-Hadhoud’s CS & C++ roadmap—focused on OOP, memory, and problem solving.",
+      text: 'Following Dr. Mohammed Abu-Hadhoud’s CS & C++ roadmap. Completed through <strong class="text-white"> (Algorithms & Problem Solving Level 3)</strong> and progressing through OOP, memory management, and core problem solving.',
       currentCourse: 9,
       totalCourses: 24,
       phase: "Phase 1: Core Foundations",
