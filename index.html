@@ -48,10 +48,10 @@
         }
 
         .apple-glass {
-            background: rgba(15, 15, 18, 0.72);
+            background: rgba(15, 15, 18, 0.78);
             backdrop-filter: saturate(180%) blur(20px);
             -webkit-backdrop-filter: saturate(180%) blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.1);
         }
 
         .text-gradient-silver {
@@ -117,26 +117,47 @@
 </head>
 <body class="selection:bg-apple-blue selection:text-white">
 
-    <header class="fixed top-5 left-0 right-0 z-50 flex justify-center px-4">
-        <nav class="apple-glass rounded-full px-6 py-3 flex items-center gap-8 text-sm font-medium shadow-2xl">
+    <!-- Sticky / Fixed Top Header + Contacts Bar -->
+    <header class="fixed top-4 left-0 right-0 z-50 flex justify-center px-3">
+        <nav class="apple-glass rounded-full px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs sm:text-sm font-medium shadow-2xl max-w-5xl w-fit">
             <a href="#hero" data-c="nav.logo" class="text-white font-semibold tracking-tight hover:text-apple-blue transition-colors"></a>
-            <div class="hidden md:flex items-center gap-6 text-apple-muted">
-                <a href="#philosophy" data-c="nav.philosophy" class="hover:text-white transition-colors"></a>
-                <a href="#foundation" data-c="nav.foundation" class="hover:text-white transition-colors"></a>
+
+            <div class="hidden md:flex items-center gap-5 text-apple-muted border-r border-white/10 pr-5">
+                <a href="#stack" data-c="nav.stack" class="hover:text-white transition-colors"></a>
                 <a href="#projects" data-c="nav.projects" class="hover:text-white transition-colors"></a>
+                <a href="#certs" data-c="nav.certs" class="hover:text-white transition-colors"></a>
             </div>
-            <a href="#contact" data-c="nav.contact" class="bg-white text-black px-4 py-1.5 rounded-full text-xs font-semibold hover:bg-opacity-90 transition-all"></a>
+
+            <!-- Always-Visible Sticky Contacts -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a id="nav-phone" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 hover:bg-emerald-500/25 transition-all font-mono text-[11px] sm:text-xs">
+                    <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                    <span data-c="contact.phoneDisplay"></span>
+                </a>
+                <a id="nav-email" title="Email" class="px-2.5 py-1 rounded-full bg-white/5 hover:bg-white/15 text-white/90 transition-all text-xs">
+                    <span data-c="contact.emailLabel"></span>
+                </a>
+                <a id="nav-linkedin" target="_blank" rel="noopener" title="LinkedIn" class="px-2.5 py-1 rounded-full bg-[#0A66C2]/80 hover:bg-[#0A66C2] text-white transition-all text-xs">
+                    <span data-c="contact.linkedinLabel"></span>
+                </a>
+                <a id="nav-github" target="_blank" rel="noopener" title="GitHub" class="px-2.5 py-1 rounded-full bg-white text-black hover:bg-white/90 transition-all text-xs font-semibold">
+                    <span data-c="contact.githubLabel"></span>
+                </a>
+            </div>
         </nav>
     </header>
 
-    <section id="hero" class="relative min-h-screen flex flex-col justify-center items-center text-center px-6 pt-20 overflow-hidden">
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative min-h-[78vh] flex flex-col justify-center items-center text-center px-6 pt-28 pb-10 overflow-hidden">
         <div class="ambient-glow top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
 
         <div id="hero-content" class="relative z-10 max-w-4xl mx-auto">
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full apple-glass text-xs font-mono text-apple-muted mb-8 hero-anim">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <a id="hero-42-link" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full apple-glass hover:border-white/30 text-xs font-mono text-apple-muted hover:text-white mb-8 hero-anim transition-all">
+                <img src="https://cdn.simpleicons.org/42/FFFFFF" alt="42 Network" class="h-4 w-auto">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
                 <span data-c="hero.pill"></span>
-            </div>
+                <span class="text-apple-blue">↗</span>
+            </a>
 
             <h1 class="text-5xl sm:text-7xl md:text-8xl font-bold tracking-tight leading-[1.05] mb-6 hero-anim">
                 <span data-c="hero.titleLine1" class="text-gradient-silver"></span><br>
@@ -147,96 +168,74 @@
 
             <div class="flex flex-wrap justify-center items-center gap-4 hero-anim">
                 <a href="#projects" data-c="hero.primaryCta" class="bg-apple-blue hover:bg-blue-500 text-white font-medium px-8 py-3.5 rounded-full transition-all shadow-lg shadow-blue-500/20"></a>
-                <a href="#foundation" data-c="hero.secondaryCta" class="apple-glass hover:bg-white/10 text-white font-medium px-8 py-3.5 rounded-full transition-all"></a>
-            </div>
-        </div>
-
-        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-60">
-            <span class="text-[11px] font-mono uppercase tracking-widest text-apple-muted">Scroll to explore</span>
-            <div class="w-5 h-8 rounded-full border border-white/20 flex justify-center p-1">
-                <div class="w-1 h-2 bg-white rounded-full animate-bounce"></div>
+                <a href="#stack" data-c="hero.secondaryCta" class="apple-glass hover:bg-white/10 text-white font-medium px-8 py-3.5 rounded-full transition-all"></a>
             </div>
         </div>
     </section>
 
-    <section id="philosophy" class="py-32 px-6 max-w-5xl mx-auto">
-        <div class="space-y-6">
-            <p data-c="philosophy.label" class="text-xs font-mono uppercase tracking-widest text-apple-blue"></p>
-            <h2 id="reveal-text" data-c="philosophy.text" class="text-2xl sm:text-4xl md:text-4xl font-semibold leading-[1.18] tracking-tight text-white/20"></h2>
-        </div>
-    </section>
-
-    <section id="foundation" class="py-24 px-6 max-w-6xl mx-auto">
-        <div class="mb-16 reveal-up">
-            <p data-c="foundation.label" class="text-xs font-mono uppercase tracking-widest text-apple-blue mb-3"></p>
-            <h2 data-c="foundation.title" class="text-4xl sm:text-5xl font-bold tracking-tight text-gradient-silver"></h2>
-            <p data-c="foundation.subtitle" class="text-apple-muted text-lg mt-3 max-w-2xl"></p>
-        </div>
-
+    <!-- 01 / 42 NETWORK (ON TOP) + CORE STACK & PROGRAMMING ADVICES (SIDE BY SIDE) -->
+    <section id="stack" class="py-16 px-6 max-w-6xl mx-auto">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
 
-            <div class="bento-card md:col-span-7 p-8 sm:p-10 flex flex-col justify-between reveal-up">
-                <div class="relative z-10">
-                    <div class="flex items-center justify-between mb-6">
-                        <span data-c="foundation.school42.badge" class="px-3 py-1 rounded-full text-xs font-mono bg-white/10 text-white"></span>
-                        <span class="text-2xl font-black tracking-tighter text-white font-mono">42</span>
+            <!-- Official 42 Network Banner Card (Full Width on Top with Large Logo) -->
+            <a id="stack-42-link" target="_blank" rel="noopener" class="bento-card md:col-span-12 p-8 sm:p-10 group reveal-up">
+                <div class="relative z-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6 sm:gap-8">
+                        <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0 group-hover:border-white/25 transition-all">
+                            <img src="https://cdn.simpleicons.org/42/FFFFFF" alt="42 Official Logo" class="h-14 sm:h-16 w-auto group-hover:scale-105 transition-transform">
+                        </div>
+                        <div>
+                            <span data-c="stack.school42.badge" class="inline-block px-3 py-1 rounded-full text-xs font-mono bg-white/10 text-white mb-3"></span>
+                            <h2 data-c="stack.school42.title" class="text-2xl sm:text-3xl font-bold text-white mb-2"></h2>
+                            <p data-c="stack.school42.text" class="text-apple-muted text-sm sm:text-base max-w-2xl leading-relaxed"></p>
+                        </div>
                     </div>
-                    <h3 data-c="foundation.school42.title" class="text-2xl sm:text-3xl font-bold text-white mb-4"></h3>
-                    <p data-c="foundation.school42.text" class="text-apple-muted leading-relaxed mb-6"></p>
+                    <span data-c="stack.school42.linkLabel" class="text-sm font-mono text-apple-blue shrink-0 group-hover:translate-x-1 transition-transform"></span>
                 </div>
+            </a>
 
-                <div id="school42-tags" class="relative z-10 pt-6 border-t border-white/10 flex flex-wrap gap-2"></div>
+            <!-- Core Engineering Stack (Left) -->
+            <div class="bento-card md:col-span-7 p-8 flex flex-col justify-between reveal-up">
+                <div class="relative z-10">
+                    <p data-c="stack.core.label" class="text-xs font-mono uppercase tracking-widest text-apple-blue mb-2"></p>
+                    <h3 data-c="stack.core.title" class="text-2xl sm:text-3xl font-bold text-white"></h3>
+                    <p data-c="stack.core.subtitle" class="text-apple-muted text-sm mt-1 mb-6"></p>
+                    <div id="stack-items" class="flex flex-wrap gap-2.5"></div>
+                </div>
             </div>
 
-            <div class="bento-card md:col-span-5 p-8 sm:p-10 flex flex-col justify-between reveal-up">
+            <!-- Programming Advices (Right, Next to Core Stack) -->
+            <div class="bento-card md:col-span-5 p-8 flex flex-col justify-between reveal-up">
                 <div class="relative z-10">
-                    <div class="flex items-center justify-between mb-6">
-                        <span data-c="foundation.advices.badge" class="px-3 py-1 rounded-full text-xs font-mono bg-apple-blue/20 text-apple-blue"></span>
+                    <div class="flex items-center justify-between mb-5">
+                        <span data-c="stack.advices.badge" class="px-3 py-1 rounded-full text-xs font-mono bg-apple-blue/20 text-apple-blue"></span>
                         <span id="course-count" class="text-xs font-mono text-apple-muted"></span>
                     </div>
-                    <h3 data-c="foundation.advices.title" class="text-2xl sm:text-3xl font-bold text-white mb-4"></h3>
-                    <p data-c="foundation.advices.text" class="text-apple-muted leading-relaxed mb-6"></p>
+                    <h3 class="text-2xl font-bold text-white mb-3">
+                        <a id="advices-link" target="_blank" rel="noopener" class="hover:text-apple-blue transition-colors inline-flex items-center gap-1.5">
+                            <span data-c="stack.advices.title"></span>
+                            <span class="text-sm text-apple-blue">↗</span>
+                        </a>
+                    </h3>
+                    <p data-c="stack.advices.text" class="text-apple-muted text-sm leading-relaxed mb-6"></p>
                 </div>
 
                 <div class="relative z-10 bg-black/50 p-4 rounded-2xl border border-white/5">
                     <div class="flex justify-between text-xs font-mono mb-2">
-                        <span data-c="foundation.advices.phase" class="text-white"></span>
-                        <span data-c="foundation.advices.status" class="text-apple-blue"></span>
+                        <span data-c="stack.advices.phase" class="text-white"></span>
+                        <span data-c="stack.advices.status" class="text-apple-blue"></span>
                     </div>
                     <div class="w-full h-2 bg-white/10 rounded-full overflow-hidden mb-3">
                         <div id="progress-bar" class="h-full bg-gradient-to-r from-apple-blue to-indigo-500 rounded-full" style="width: 0%;"></div>
                     </div>
-                    <p data-c="foundation.advices.done" class="text-[11px] font-mono text-apple-muted"></p>
+                    <p data-c="stack.advices.done" class="text-[11px] font-mono text-apple-muted"></p>
                 </div>
-            </div>
-
-            <!-- Core Engineering Stack Card -->
-            <div class="bento-card md:col-span-12 p-8 sm:p-10 reveal-up">
-                <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
-                    <div>
-                        <p data-c="foundation.stack.label" class="text-xs font-mono uppercase tracking-widest text-apple-blue mb-2"></p>
-                        <h3 data-c="foundation.stack.title" class="text-2xl font-bold text-white"></h3>
-                        <p data-c="foundation.stack.subtitle" class="text-apple-muted text-sm mt-1"></p>
-                    </div>
-                    <div id="stack-items" class="flex flex-wrap gap-3"></div>
-                </div>
-            </div>
-
-            <!-- Marginal Certifications Card -->
-            <div class="bento-card md:col-span-12 p-6 sm:p-8 reveal-up bg-gradient-to-br from-[#241044] via-[#171323] to-[#0d0c12] border border-purple-500/50 shadow-xl shadow-black/30">
-                <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 gap-4">
-                    <div>
-                        <p data-c="foundation.certs.badge" class="text-[10px] font-mono uppercase tracking-widest text-apple-muted mb-1"></p>
-                        <h3 data-c="foundation.certs.title" class="text-xl font-bold text-white/80"></h3>
-                    </div>
-                    <p data-c="foundation.certs.text" class="text-apple-muted text-xs max-w-md text-left md:text-right"></p>
-                </div>
-                <div id="cert-items" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
             </div>
 
         </div>
     </section>
 
+    <!-- 02 / SELECTED PROJECTS -->
     <section id="projects" class="py-24 px-6 max-w-6xl mx-auto">
         <div class="mb-16 reveal-up">
             <p data-c="projects.label" class="text-xs font-mono uppercase tracking-widest text-apple-blue mb-3"></p>
@@ -247,21 +246,27 @@
         <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
     </section>
 
-    <footer id="contact" class="py-24 px-6 border-t border-white/10 text-center">
-        <div class="max-w-3xl mx-auto reveal-up">
-            <p data-c="contact.label" class="text-xs font-mono uppercase tracking-widest text-apple-blue mb-4"></p>
-            <h2 data-c="contact.title" class="text-4xl sm:text-6xl font-bold tracking-tight text-gradient-silver mb-6"></h2>
-            <p data-c="contact.text" class="text-apple-muted text-lg mb-10"></p>
-            <div class="flex justify-center flex-wrap gap-4 mb-16">
-                <a id="github-link" data-c="contact.githubLabel" target="_blank" rel="noopener" class="bg-white text-black font-semibold px-7 py-3 rounded-full hover:bg-opacity-90 transition-all"></a>
-                <a id="linkedin-link" data-c="contact.linkedinLabel" target="_blank" rel="noopener" class="bg-[#0A66C2] text-white font-semibold px-7 py-3 rounded-full hover:bg-opacity-90 transition-all"></a>
-                <a id="email-link" data-c="contact.emailLabel" class="apple-glass text-white font-semibold px-7 py-3 rounded-full hover:bg-white/10 transition-all"></a>
+    <!-- 03 / COURSERA CERTIFICATIONS -->
+    <section id="certs" class="py-16 px-6 max-w-6xl mx-auto">
+        <div class="bento-card p-6 sm:p-8 reveal-up bg-gradient-to-br from-[#241044] via-[#171323] to-[#0d0c12] border border-purple-500/40">
+            <div class="relative z-10">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 gap-4">
+                    <div>
+                        <p data-c="certs.label" class="text-xs font-mono uppercase tracking-widest text-apple-blue mb-1"></p>
+                        <h2 data-c="certs.title" class="text-2xl font-bold text-white"></h2>
+                    </div>
+                    <p data-c="certs.text" class="text-apple-muted text-xs max-w-md md:text-right"></p>
+                </div>
+                <div id="cert-items" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
             </div>
-            <p data-c="contact.footer" class="text-xs text-apple-muted font-mono"></p>
         </div>
+    </section>
+
+    <!-- MINIMAL FOOTER -->
+    <footer class="py-12 px-6 border-t border-white/10 text-center">
+        <p data-c="contact.footer" class="text-xs text-apple-muted font-mono"></p>
     </footer>
 
-    <!-- Scripts (Content.js and Projects.js remain exactly as you have them) -->
     <script src="Content.js"></script>
     <script src="Projects.js"></script>
 
@@ -272,37 +277,42 @@
             el.innerHTML = get(CONTENT, el.dataset.c);
         });
 
-        document.getElementById("school42-tags").innerHTML = CONTENT.foundation.school42.tags
-            .map((t) => `<span class="text-xs font-mono px-3 py-1.5 rounded-lg bg-white/5 text-gray-300">${t}</span>`)
+        // Sticky Contact Links
+        document.getElementById("nav-phone").href = CONTENT.contact.phoneUrl;
+        document.getElementById("nav-email").href = CONTENT.contact.emailUrl;
+        document.getElementById("nav-linkedin").href = CONTENT.contact.linkedinUrl;
+        document.getElementById("nav-github").href = CONTENT.contact.githubUrl;
+
+        // 42 & Programming Advices Links
+        document.getElementById("hero-42-link").href = CONTENT.hero.school42Url;
+        document.getElementById("stack-42-link").href = CONTENT.stack.school42.url;
+        document.getElementById("advices-link").href = CONTENT.stack.advices.url;
+
+        // Core Stack Items
+        document.getElementById("stack-items").innerHTML = CONTENT.stack.core.items
+            .map((i) => `<div class="px-4 py-2 rounded-xl bg-white/5 border border-white/10 font-mono text-xs sm:text-sm text-white">${i}</div>`)
             .join("");
 
-        document.getElementById("stack-items").innerHTML = CONTENT.foundation.stack.items
-            .map((i) => `<div class="px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 font-mono text-sm text-white">${i}</div>`)
-            .join("");
-
-        const adv = CONTENT.foundation.advices;
+        // Programming Advices Progress
+        const adv = CONTENT.stack.advices;
         document.getElementById("course-count").textContent =
             `Course ${String(adv.currentCourse).padStart(2, "0")} / ${adv.totalCourses}`;
         document.getElementById("progress-bar").style.width =
             `${Math.round((adv.currentCourse / adv.totalCourses) * 100)}%`;
 
-        document.getElementById("github-link").href = CONTENT.contact.githubUrl;
-        document.getElementById("email-link").href = CONTENT.contact.emailUrl;
-        document.getElementById("linkedin-link").href = CONTENT.contact.linkedinUrl;
-
-        if (CONTENT.foundation.certs) {
-            document.getElementById("cert-items").innerHTML = CONTENT.foundation.certs.items
-                .map((cert) => `
-                    <div class="flex items-center justify-between p-2.5 rounded-lg bg-white/5 border border-white/5 hover:bg-white/10 transition-colors group">
-                        <div class="overflow-hidden pr-2">
-                            <p class="text-[12px] font-medium text-white/80 truncate">${cert.name}</p>
-                            <p class="text-[10px] font-mono text-apple-muted truncate">${cert.issuer}</p>
-                        </div>
-                        <a href="${cert.url}" target="_blank" rel="noopener" class="text-apple-muted group-hover:text-white text-[11px] hover:underline shrink-0 transition-colors">View ↗</a>
+        // Coursera Certifications
+        document.getElementById("cert-items").innerHTML = CONTENT.certs.items
+            .map((cert) => `
+                <div class="flex items-center justify-between p-2.5 rounded-lg bg-white/5 border border-white/5 hover:bg-white/10 transition-colors group">
+                    <div class="overflow-hidden pr-2">
+                        <p class="text-[12px] font-medium text-white/90 truncate">${cert.name}</p>
+                        <p class="text-[10px] font-mono text-apple-muted truncate">${cert.issuer}</p>
                     </div>
-                `).join("");
-        }
+                    <a href="${cert.url}" target="_blank" rel="noopener" class="text-apple-muted group-hover:text-white text-[11px] hover:underline shrink-0 transition-colors">View ↗</a>
+                </div>
+            `).join("");
 
+        // Projects Grid
         const typeColor = { "42": "text-apple-blue", algo: "text-emerald-400", ai: "text-violet-400" };
         const typeLabel = { "42": "42 Core Project", algo: "Algorithms & Problem Solving", ai: "AI & LLMs" };
 
@@ -329,7 +339,6 @@
     <script>
         gsap.registerPlugin(ScrollTrigger);
 
-        // 1. Hero Entrance Animation
         gsap.from(".hero-anim", {
             y: 40,
             opacity: 0,
@@ -338,7 +347,6 @@
             ease: "power3.out"
         });
 
-        // 2. Hero Scale & Fade Out on Scroll
         gsap.to("#hero-content", {
             scrollTrigger: {
                 trigger: "#hero",
@@ -351,46 +359,25 @@
             y: -60
         });
 
-        // 3. Word-by-Word Scroll Illumination in Philosophy Section
-        const revealText = document.getElementById("reveal-text");
-        const words = revealText.innerText.split(" ");
-        revealText.innerHTML = words.map(word => `<span class="inline-block opacity-20 transition-opacity duration-200 mr-2">${word}</span>`).join("");
-
-        gsap.to("#reveal-text span", {
-            scrollTrigger: {
-                trigger: "#philosophy",
-                start: "top 75%",
-                end: "bottom 55%",
-                scrub: 0.5
-            },
-            opacity: 1,
-            color: "#f5f5f7",
-            stagger: 0.1
-        });
-
-        // 4. Smooth Reveal-Up for Bento Cards & Sections
         gsap.utils.toArray(".reveal-up").forEach((elem) => {
             gsap.from(elem, {
                 scrollTrigger: {
                     trigger: elem,
-                    start: "top 85%",
+                    start: "top 88%",
                     toggleActions: "play none none reverse"
                 },
-                y: 50,
+                y: 45,
                 opacity: 0,
-                duration: 0.9,
+                duration: 0.85,
                 ease: "power3.out"
             });
         });
 
-        // 5. Interactive Mouse Spotlight on Bento Cards
         document.querySelectorAll(".bento-card").forEach((card) => {
             card.addEventListener("mousemove", (e) => {
                 const rect = card.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                card.style.setProperty("--mouse-x", `${x}px`);
-                card.style.setProperty("--mouse-y", `${y}px`);
+                card.style.setProperty("--mouse-x", `${e.clientX - rect.left}px`);
+                card.style.setProperty("--mouse-y", `${e.clientY - rect.top}px`);
             });
         });
     </script>
