@@ -49,6 +49,8 @@ const CONTENT = {
       badge: "Structured Roadmap",
       title: "Programming Advices",
       url: "https://programmingadvices.com",
+      repoUrl: "https://github.com/Ahmadalameri-0/Proplem_Solving",
+      repoLabel: "Problem Solving Repo (GitHub) →",
       text: 'Following Dr. Mohammed Abu-Hadhoud’s CS & C++ roadmap. Completed <strong class="text-white">C++ L1–L2, Pointers & Memory, and Problem Solving L1–L3</strong>, and currently advancing through intermediate problem solving and OOP.',
       currentCourse: 9,
       totalCourses: 24,
